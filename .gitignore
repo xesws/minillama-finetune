@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebooks
+*.ipynb_checkpoints
+temp.ipynb
+.ipynb
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude Code local settings
+.claude/
+
+# Model files
+tokenizer.model
+
+# Documentation
+README.md
+
+# Submission packages
+*.zip
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Test/cache files
+.pytest_cache/
+.coverage
+htmlcov/

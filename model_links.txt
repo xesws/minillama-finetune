@@ -1,0 +1,18 @@
+Due to the 10MB submission size limit, the trained model files have been uploaded to Google Drive.
+Please use the links below to access the model files for verification:
+
+https://drive.google.com/file/d/1a0tsb_PCfFzMddeU6dTW05B2_sYPreRo/view?usp=drive_link
+
+1. Pre-trained Model:
+   - File: stories42M.pt (232MB)
+
+2. Fine-tuned Model:
+   - File: finetune-5-1e-05.pt (500MB)
+
+3. LoRA Fine-tuned Model:
+   - File: lora-5-2e-05.pt (168MB)
+
+for use:
+- download the models to the same directory as the submission files
+- the models are required for running text generation and validation
+- all model files use the same naming convention as expected by the code
